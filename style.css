@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+
+}
+h1{
+    font-style: bold;
+    color: purple;
+    font-weight: bolder;
+}
+h2{
+    color: rgb(177, 60, 42);
+    transform:scale(1);
+   
+   transition: transform 0.35s;
+}
+.box{
+   
+   display: flex;
+   justify-content: center;
+    
+}
+.blue{
+    height: 180px;
+    width: 180px;
+    background-color: orange;
+    border-radius: 50px;
+    margin: 2rem;
+    border: 10px solid black;
+}
+.green{
+    height: 180px;
+    width: 180px;
+    background-color: rgb(224, 20, 218);
+    border-radius: 50px;
+    margin: 2rem;
+    border: 10px solid black;
+
+}
+.yellow{
+    height: 180px;
+    width: 180px;
+    background-color: yellow;
+    border-radius: 50px;
+    margin: 2rem;
+    border: 10px solid black;
+
+}
+.pink{
+    height: 180px;
+    width: 180px;
+    background-color: rgb(226, 23, 158);
+    border-radius: 50px;
+    margin: 2rem;
+    border: 10px solid black;
+
+}
+.flash{
+   transform:scale(1.3);
+   box-shadow: 0 0 20px
+   rgba(255,255,0.8);
+   transition: transform 0.35s,box-shadow 0.3s;
+}
+.userflash{
+    background-color: black;
+    
+}
